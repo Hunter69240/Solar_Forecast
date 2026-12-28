@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T04:41:43",
+  "generated_at": "2026-12-28T08:41:42",
   "predictions": [
     {
       "datetime": "2026-12-28T00:00:00",
-      "ac_power": 171.35
+      "ac_power": 318.19
     },
     {
       "datetime": "2026-12-28T01:00:00",
-      "ac_power": 116.31
+      "ac_power": 282.4
     },
     {
       "datetime": "2026-12-28T02:00:00",
@@ -31,79 +31,79 @@
     },
     {
       "datetime": "2026-12-28T07:00:00",
-      "ac_power": 102.91
+      "ac_power": 185.31
     },
     {
       "datetime": "2026-12-28T08:00:00",
-      "ac_power": 598.07
+      "ac_power": 1170.72
     },
     {
       "datetime": "2026-12-28T09:00:00",
-      "ac_power": 2885.61
+      "ac_power": 3042.01
     },
     {
       "datetime": "2026-12-28T10:00:00",
-      "ac_power": 3525.65
+      "ac_power": 3218.67
     },
     {
       "datetime": "2026-12-28T11:00:00",
-      "ac_power": 3678.68
+      "ac_power": 3728.13
     },
     {
       "datetime": "2026-12-28T12:00:00",
-      "ac_power": 3784.63
+      "ac_power": 3828.61
     },
     {
       "datetime": "2026-12-28T13:00:00",
-      "ac_power": 3681.07
+      "ac_power": 3769.98
     },
     {
       "datetime": "2026-12-28T14:00:00",
-      "ac_power": 3560.81
+      "ac_power": 3447.19
     },
     {
       "datetime": "2026-12-28T15:00:00",
-      "ac_power": 2958.57
+      "ac_power": 2966.46
     },
     {
       "datetime": "2026-12-28T16:00:00",
-      "ac_power": 1914.23
+      "ac_power": 1885.9
     },
     {
       "datetime": "2026-12-28T17:00:00",
-      "ac_power": 920.25
+      "ac_power": 833.75
     },
     {
       "datetime": "2026-12-28T18:00:00",
-      "ac_power": 137.99
+      "ac_power": 136.0
     },
     {
       "datetime": "2026-12-28T19:00:00",
-      "ac_power": 117.27
+      "ac_power": 130.79
     },
     {
       "datetime": "2026-12-28T20:00:00",
-      "ac_power": 87.94
+      "ac_power": 110.48
     },
     {
       "datetime": "2026-12-28T21:00:00",
-      "ac_power": 104.22
+      "ac_power": 122.01
     },
     {
       "datetime": "2026-12-28T22:00:00",
-      "ac_power": 120.22
+      "ac_power": 140.4
     },
     {
       "datetime": "2026-12-28T23:00:00",
-      "ac_power": 126.1
+      "ac_power": 142.69
     },
     {
       "datetime": "2026-12-29T00:00:00",
-      "ac_power": 444.45
+      "ac_power": 34.44
     },
     {
       "datetime": "2026-12-29T01:00:00",
-      "ac_power": 398.85
+      "ac_power": 0.0
     },
     {
       "datetime": "2026-12-29T02:00:00",
@@ -127,71 +127,71 @@
     },
     {
       "datetime": "2026-12-29T07:00:00",
-      "ac_power": 265.87
+      "ac_power": 53.68
     },
     {
       "datetime": "2026-12-29T08:00:00",
-      "ac_power": 1446.58
+      "ac_power": 1537.18
     },
     {
       "datetime": "2026-12-29T09:00:00",
-      "ac_power": 2760.49
+      "ac_power": 3144.33
     },
     {
       "datetime": "2026-12-29T10:00:00",
-      "ac_power": 3304.93
+      "ac_power": 3491.41
     },
     {
       "datetime": "2026-12-29T11:00:00",
-      "ac_power": 3673.93
+      "ac_power": 3762.09
     },
     {
       "datetime": "2026-12-29T12:00:00",
-      "ac_power": 3899.09
+      "ac_power": 3861.24
     },
     {
       "datetime": "2026-12-29T13:00:00",
-      "ac_power": 3881.28
+      "ac_power": 3776.76
     },
     {
       "datetime": "2026-12-29T14:00:00",
-      "ac_power": 3694.64
+      "ac_power": 3337.83
     },
     {
       "datetime": "2026-12-29T15:00:00",
-      "ac_power": 3319.41
+      "ac_power": 3077.07
     },
     {
       "datetime": "2026-12-29T16:00:00",
-      "ac_power": 1968.3
+      "ac_power": 2323.06
     },
     {
       "datetime": "2026-12-29T17:00:00",
-      "ac_power": 745.22
+      "ac_power": 862.7
     },
     {
       "datetime": "2026-12-29T18:00:00",
-      "ac_power": 171.64
+      "ac_power": 105.59
     },
     {
       "datetime": "2026-12-29T19:00:00",
-      "ac_power": 10.1
+      "ac_power": 16.19
     },
     {
       "datetime": "2026-12-29T20:00:00",
-      "ac_power": 176.87
+      "ac_power": 177.19
     },
     {
       "datetime": "2026-12-29T21:00:00",
-      "ac_power": 165.93
+      "ac_power": 0.0
     },
     {
       "datetime": "2026-12-29T22:00:00",
-      "ac_power": 29.8
+      "ac_power": 11.68
     },
     {
       "datetime": "2026-12-29T23:00:00",
-      "ac_power": 35.63
+      "ac_power": 0.0
     },
     {
       "datetime": "2026-12-30T00:00:00",
@@ -219,75 +219,75 @@
     },
     {
       "datetime": "2026-12-30T06:00:00",
-      "ac_power": 1.74
-    },
-    {
-      "datetime": "2026-12-30T07:00:00",
-      "ac_power": 230.54
-    },
-    {
-      "datetime": "2026-12-30T08:00:00",
-      "ac_power": 934.64
-    },
-    {
-      "datetime": "2026-12-30T09:00:00",
-      "ac_power": 2132.07
-    },
-    {
-      "datetime": "2026-12-30T10:00:00",
-      "ac_power": 2940.65
-    },
-    {
-      "datetime": "2026-12-30T11:00:00",
-      "ac_power": 3807.29
-    },
-    {
-      "datetime": "2026-12-30T12:00:00",
-      "ac_power": 3511.2
-    },
-    {
-      "datetime": "2026-12-30T13:00:00",
-      "ac_power": 3684.09
-    },
-    {
-      "datetime": "2026-12-30T14:00:00",
-      "ac_power": 2983.22
-    },
-    {
-      "datetime": "2026-12-30T15:00:00",
-      "ac_power": 2390.69
-    },
-    {
-      "datetime": "2026-12-30T16:00:00",
-      "ac_power": 2368.74
-    },
-    {
-      "datetime": "2026-12-30T17:00:00",
-      "ac_power": 780.75
-    },
-    {
-      "datetime": "2026-12-30T18:00:00",
-      "ac_power": 123.65
-    },
-    {
-      "datetime": "2026-12-30T19:00:00",
-      "ac_power": 173.45
-    },
-    {
-      "datetime": "2026-12-30T20:00:00",
-      "ac_power": 183.65
-    },
-    {
-      "datetime": "2026-12-30T21:00:00",
       "ac_power": 0.0
     },
     {
+      "datetime": "2026-12-30T07:00:00",
+      "ac_power": 190.31
+    },
+    {
+      "datetime": "2026-12-30T08:00:00",
+      "ac_power": 551.11
+    },
+    {
+      "datetime": "2026-12-30T09:00:00",
+      "ac_power": 2510.09
+    },
+    {
+      "datetime": "2026-12-30T10:00:00",
+      "ac_power": 3652.75
+    },
+    {
+      "datetime": "2026-12-30T11:00:00",
+      "ac_power": 3731.72
+    },
+    {
+      "datetime": "2026-12-30T12:00:00",
+      "ac_power": 3538.14
+    },
+    {
+      "datetime": "2026-12-30T13:00:00",
+      "ac_power": 2864.91
+    },
+    {
+      "datetime": "2026-12-30T14:00:00",
+      "ac_power": 3557.98
+    },
+    {
+      "datetime": "2026-12-30T15:00:00",
+      "ac_power": 2826.74
+    },
+    {
+      "datetime": "2026-12-30T16:00:00",
+      "ac_power": 2306.11
+    },
+    {
+      "datetime": "2026-12-30T17:00:00",
+      "ac_power": 829.61
+    },
+    {
+      "datetime": "2026-12-30T18:00:00",
+      "ac_power": 161.84
+    },
+    {
+      "datetime": "2026-12-30T19:00:00",
+      "ac_power": 177.07
+    },
+    {
+      "datetime": "2026-12-30T20:00:00",
+      "ac_power": 13.02
+    },
+    {
+      "datetime": "2026-12-30T21:00:00",
+      "ac_power": 45.9
+    },
+    {
       "datetime": "2026-12-30T22:00:00",
-      "ac_power": 35.65
+      "ac_power": 50.85
     },
     {
       "datetime": "2026-12-30T23:00:00",
-      "ac_power": 58.79
+      "ac_power": 70.2
     },
     {
       "datetime": "2026-12-31T00:00:00",
@@ -295,7 +295,7 @@
     },
     {
       "datetime": "2026-12-31T01:00:00",
-      "ac_power": 0.0
+      "ac_power": 199.96
     },
     {
       "datetime": "2026-12-31T02:00:00",
@@ -311,87 +311,87 @@
     },
     {
       "datetime": "2026-12-31T05:00:00",
-      "ac_power": 11.4
+      "ac_power": 0.0
     },
     {
       "datetime": "2026-12-31T06:00:00",
-      "ac_power": 14.3
+      "ac_power": 0.0
     },
     {
       "datetime": "2026-12-31T07:00:00",
-      "ac_power": 327.81
+      "ac_power": 328.61
     },
     {
       "datetime": "2026-12-31T08:00:00",
-      "ac_power": 1452.63
+      "ac_power": 1198.36
     },
     {
       "datetime": "2026-12-31T09:00:00",
-      "ac_power": 2707.98
+      "ac_power": 2772.26
     },
     {
       "datetime": "2026-12-31T10:00:00",
-      "ac_power": 3272.82
+      "ac_power": 2754.21
     },
     {
       "datetime": "2026-12-31T11:00:00",
-      "ac_power": 3461.48
+      "ac_power": 3330.4
     },
     {
       "datetime": "2026-12-31T12:00:00",
-      "ac_power": 3782.14
+      "ac_power": 3695.4
     },
     {
       "datetime": "2026-12-31T13:00:00",
-      "ac_power": 3847.78
+      "ac_power": 3440.6
     },
     {
       "datetime": "2026-12-31T14:00:00",
-      "ac_power": 3641.11
+      "ac_power": 2937.83
     },
     {
       "datetime": "2026-12-31T15:00:00",
-      "ac_power": 2581.77
+      "ac_power": 2675.66
     },
     {
       "datetime": "2026-12-31T16:00:00",
-      "ac_power": 1986.1
+      "ac_power": 1442.18
     },
     {
       "datetime": "2026-12-31T17:00:00",
-      "ac_power": 1101.65
+      "ac_power": 450.75
     },
     {
       "datetime": "2026-12-31T18:00:00",
-      "ac_power": 120.81
+      "ac_power": 108.35
     },
     {
       "datetime": "2026-12-31T19:00:00",
-      "ac_power": 158.18
+      "ac_power": 130.68
     },
     {
       "datetime": "2026-12-31T20:00:00",
-      "ac_power": 149.5
+      "ac_power": 172.59
     },
     {
       "datetime": "2026-12-31T21:00:00",
-      "ac_power": 117.53
+      "ac_power": 134.78
     },
     {
       "datetime": "2026-12-31T22:00:00",
-      "ac_power": 110.68
+      "ac_power": 12.56
     },
     {
       "datetime": "2026-12-31T23:00:00",
-      "ac_power": 126.36
+      "ac_power": 11.4
     },
     {
       "datetime": "2027-01-01T00:00:00",
-      "ac_power": 27.36
+      "ac_power": 71.29
     },
     {
       "datetime": "2027-01-01T01:00:00",
-      "ac_power": 0.0
+      "ac_power": 7.12
     },
     {
       "datetime": "2027-01-01T02:00:00",
@@ -403,59 +403,59 @@
     },
     {
       "datetime": "2027-01-01T04:00:00",
-      "ac_power": 8.39
+      "ac_power": 0.0
     },
     {
       "datetime": "2027-01-01T05:00:00",
-      "ac_power": 3.47
+      "ac_power": 0.0
     },
     {
       "datetime": "2027-01-01T06:00:00",
-      "ac_power": 17.12
+      "ac_power": 0.0
     },
     {
       "datetime": "2027-01-01T07:00:00",
-      "ac_power": 354.31
+      "ac_power": 312.38
     },
     {
       "datetime": "2027-01-01T08:00:00",
-      "ac_power": 1501.59
+      "ac_power": 1754.06
     },
     {
       "datetime": "2027-01-01T09:00:00",
-      "ac_power": 3264.33
+      "ac_power": 3723.57
     },
     {
       "datetime": "2027-01-01T10:00:00",
-      "ac_power": 3882.42
+      "ac_power": 3981.89
     },
     {
       "datetime": "2027-01-01T11:00:00",
-      "ac_power": 3960.9
+      "ac_power": 4024.93
     },
     {
       "datetime": "2027-01-01T12:00:00",
-      "ac_power": 4007.75
+      "ac_power": 4079.0
     },
     {
       "datetime": "2027-01-01T13:00:00",
-      "ac_power": 3859.81
+      "ac_power": 3973.45
     },
     {
       "datetime": "2027-01-01T14:00:00",
-      "ac_power": 3717.24
+      "ac_power": 3882.51
     },
     {
       "datetime": "2027-01-01T15:00:00",
-      "ac_power": 3211.6
+      "ac_power": 3414.99
     },
     {
       "datetime": "2027-01-01T16:00:00",
-      "ac_power": 2556.45
+      "ac_power": 2409.36
     },
     {
       "datetime": "2027-01-01T17:00:00",
-      "ac_power": 768.33
+      "ac_power": 770.35
     },
     {
       "datetime": "2027-01-01T18:00:00",
@@ -463,99 +463,99 @@
     },
     {
       "datetime": "2027-01-01T19:00:00",
-      "ac_power": 45.76
+      "ac_power": 57.87
     },
     {
       "datetime": "2027-01-01T20:00:00",
-      "ac_power": 70.28
+      "ac_power": 78.74
     },
     {
       "datetime": "2027-01-01T21:00:00",
-      "ac_power": 77.91
+      "ac_power": 39.01
     },
     {
       "datetime": "2027-01-01T22:00:00",
-      "ac_power": 85.33
+      "ac_power": 71.49
     },
     {
       "datetime": "2027-01-01T23:00:00",
-      "ac_power": 92.29
+      "ac_power": 90.02
     },
     {
       "datetime": "2027-01-02T00:00:00",
-      "ac_power": 160.64
+      "ac_power": 161.67
     },
     {
       "datetime": "2027-01-02T01:00:00",
-      "ac_power": 152.65
+      "ac_power": 128.95
     },
     {
       "datetime": "2027-01-02T02:00:00",
-      "ac_power": 138.15
+      "ac_power": 107.12
     },
     {
       "datetime": "2027-01-02T03:00:00",
-      "ac_power": 121.31
+      "ac_power": 106.08
     },
     {
       "datetime": "2027-01-02T04:00:00",
-      "ac_power": 96.59
+      "ac_power": 120.58
     },
     {
       "datetime": "2027-01-02T05:00:00",
-      "ac_power": 64.46
+      "ac_power": 125.53
     },
     {
       "datetime": "2027-01-02T06:00:00",
-      "ac_power": 6.15
+      "ac_power": 121.7
     },
     {
       "datetime": "2027-01-02T07:00:00",
-      "ac_power": 74.15
+      "ac_power": 331.95
     },
     {
       "datetime": "2027-01-02T08:00:00",
-      "ac_power": 1847.5
+      "ac_power": 1348.35
     },
     {
       "datetime": "2027-01-02T09:00:00",
-      "ac_power": 3218.76
+      "ac_power": 3447.19
     },
     {
       "datetime": "2027-01-02T10:00:00",
-      "ac_power": 4145.6
+      "ac_power": 3966.54
     },
     {
       "datetime": "2027-01-02T11:00:00",
-      "ac_power": 4588.73
+      "ac_power": 4549.39
     },
     {
       "datetime": "2027-01-02T12:00:00",
-      "ac_power": 4727.95
+      "ac_power": 4732.53
     },
     {
       "datetime": "2027-01-02T13:00:00",
-      "ac_power": 4700.39
+      "ac_power": 4707.04
     },
     {
       "datetime": "2027-01-02T14:00:00",
-      "ac_power": 4447.86
+      "ac_power": 4443.6
     },
     {
       "datetime": "2027-01-02T15:00:00",
-      "ac_power": 3313.9
+      "ac_power": 3909.85
     },
     {
       "datetime": "2027-01-02T16:00:00",
-      "ac_power": 2353.72
+      "ac_power": 2412.69
     },
     {
       "datetime": "2027-01-02T17:00:00",
-      "ac_power": 1085.78
+      "ac_power": 858.22
     },
     {
       "datetime": "2027-01-02T18:00:00",
-      "ac_power": 78.31
+      "ac_power": 0.0
     },
     {
       "datetime": "2027-01-02T19:00:00",
